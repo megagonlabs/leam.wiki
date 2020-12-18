@@ -45,6 +45,7 @@ data.add_udf(get_ngrams)
 ```
 
 ## Apply UDF
+[Download model](https://drive.google.com/file/d/1ok6nspVcYi7kxuDgdkA491DhmjQHHeug/view?usp=sharing)
 ```python
 text.apply_udf("get_ngrams", 10, 2, md_tag="ngrams")
 text.visualize("barchart", md_tag="ngrams")
