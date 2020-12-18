@@ -4,6 +4,6 @@
 3. [[VTA Operator Classes]]
 4. [[VITAL Documentation]]
 5. [[Leam Architecture]]
-6. [[User Study Workflows]]
+6. [[Example Workflows]]
     1. [[Tweet Classification VITAL Workflow]]
     2. [[SPAM Detection VITAL Workflow]]
