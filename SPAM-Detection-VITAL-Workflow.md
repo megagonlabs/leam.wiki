@@ -53,6 +53,7 @@ text.visualize("barchart", md_tag="ngrams")
 ```
 
 ## Load and apply model
+[Download model](https://drive.google.com/file/d/1NXX0Z6AtyHx4JJ0B9wTE1PspNN8iiHYa/view?usp=sharing)
 ```python
 model = data.get_model("sms_spam.h5")
 model.predict("text")
