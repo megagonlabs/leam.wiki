@@ -13,6 +13,6 @@ Following is the outline of the `Leam Wiki`:
 * [[VTA Operator Classes]]
 * [[VITAL Documentation]]
 * [[Leam Architecture]]
-* [[User Study Workflows]]
+* [[Example Workflows]]
     * [[Tweet Classification VITAL Workflow]]
     * [[SPAM Detection VITAL Workflow]]
